@@ -53,11 +53,4 @@ This project is released under the MIT License.
 
 Feel free to contribute or raise issues for improvements!
 
-[1](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-[2](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
-[3](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
-[4](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
-[5](https://www.geeksforgeeks.org/git/what-is-github-readme-file-and-markdown/)
-[6](https://www.makeareadme.com)
-[7](https://www.markdownguide.org/basic-syntax/)
-[8](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)
+
